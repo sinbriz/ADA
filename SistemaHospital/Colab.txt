@@ -1,0 +1,1 @@
+Hola, probé Métricas.py en Colab pues lo estabamos haciendo ahí, las gráficas me funcionaron ahí, no lo pude probar en VSC porque no tengo las librerias necesarias instaladas como pandas y matplotlib.pyplot, digame si tiene algun problema al ejecutarlo
